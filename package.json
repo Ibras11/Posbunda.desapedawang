@@ -1,0 +1,35 @@
+{
+  "name": "posbunda",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "antd": "^6.7.2",
+    "aos": "^2.3.4",
+    "dayjs": "^1.11.11",
+    "lucide-react": "^1.24.0",
+    "mysql2": "^3.22.6",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-hot-toast": "^2.6.0",
+    "swagger-ui-dist": "^5.32.8",
+    "sweetalert2": "^11.12.0",
+    "sweetalert2-react-content": "^5.1.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/aos": "^3.0.8",
+    "@types/node": "26.1.1",
+    "@types/react": "19.2.17",
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.16",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.6.3"
+  }
+}
