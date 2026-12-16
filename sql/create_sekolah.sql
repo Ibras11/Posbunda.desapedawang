@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS sekolah (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nama VARCHAR(100) NOT NULL,
+  nik VARCHAR(30),
+  jenjang_sekolah VARCHAR(30) NOT NULL,
+  jenis_kelamin VARCHAR(10),
+  tgl_lahir DATE,
+  usia INT,
+  tb DECIMAL(6,2),
+  bb DECIMAL(6,2),
+  tensi VARCHAR(20),
+  lp DECIMAL(6,2),
+  lla DECIMAL(6,2),
+  tbc VARCHAR(30),
+  alamat TEXT,
+  keterangan TEXT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
