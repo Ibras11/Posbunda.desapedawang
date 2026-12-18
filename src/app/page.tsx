@@ -277,13 +277,7 @@ export default function LandingPage() {
             className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 w-full grid md:grid-cols-2 gap-8 lg:gap-12 items-center'
           >
           <div className='max-w-xl order-2 md:order-1'>
-            <div className='inline-flex items-center gap-2 rounded-full bg-[#104F17]/10 px-2 py-1 pr-3 text-xs text-slate-700'>
-              <span className='rounded-full bg-[#104F17] px-2 py-0.5 text-[10px] font-semibold text-white'>
-                Baru
-              </span>
-              Sistem data stunting balita Desa Pedawang, Kec. Karanganyar
-            </div>
-            <h1 className='mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-slate-900'>
+            <h1 className='text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-slate-900'>
               Pantau Tumbuh
               <br />
               Kembang, <span className='text-[#104F17]'>Cegah Stunting!</span>
